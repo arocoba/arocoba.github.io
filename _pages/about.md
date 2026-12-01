@@ -9,14 +9,10 @@ redirect_from:
 
 Welcome to my professional webpage.
 
-I am a Tenured Associate Professor of Electronics at Rey Juan Carlos University ([URJC](https://www.urjc.es/)) and a researcher in photonics and semiconductor lasers affiliated with the Madrid Institute of Materials Sciences ([ICMM-CSIC](https://www.icmm.csic.es/)).
+My research lies at the intersection of photonics and optoelectronics, with a particular emphasis on semiconductor lasers, disordered and scattering media, and nonlinear laser dynamics. A central theme of my work is the fabrication and characterization of semiconductor laser diodes with engineered scattering feedback, also known as random laser diodes. I am particularly interested in their complex dynamical behaviour and their potential for physical and neuromorphic computing, including reservoir computing and other unconventional information-processing approaches.
 
-I received a PhD in Telecommunications Engineering from the Technical University of Madrid ([UPM](https://www.etsit.upm.es/)) in 2011. My doctoral research focused on ultrashort optical pulse generation and characterization in semiconductor lasers for high-speed optical communication systems. A copy of my Thesis can be downloaded [here](https://oa.upm.es/8972/1/ANTONIO_CONSOLI_BARONE.pdf).
+I develop my research and experimental activities in the laboratory of applied optoelectronics at the Escuela de Ingeniería de Fuenlabrada, Universidad Rey Juan Carlos ([EIF-URJC](https://www.urjc.es/eif)), which provides facilities for pulsed-laser surface ablation and controlled material modification, as well as static and dynamic characterization of semiconductor laser diodes. Its activities also include the development of automated measurement systems, instrumentation control, and electronic integration for advanced optoelectronic experiments.
 
-After completing my PhD, I worked as a postdoctoral researcher at UPM on pulsed semiconductor lasers and spaceborne LiDAR applications. In 2014, I joined ICMM-CSIC, where I began working on disordered photonics and random lasers. My research activities at ICMM-CSIC continue to focus on disordered photonics, with a particular emphasis on semiconductor random lasers and their complex dynamics.
-
-In parallel with my research career, I joined Rey Juan Carlos University (URJC) in 2017 as a full-time Assistant Professor. Since 2022, I have held the position of Tenured Associate Professor of Electronics at URJC, where I have taught electronics courses across several engineering programs, including Biomedical Engineering, Aerospace Engineering, Telecommunications Engineering, and Telematics Engineering.
-
-My research interests include semiconductor lasers, random lasers, disordered photonics, and complex laser dynamics.
+Alongside my research activities, I teach electronics courses at EIF-URJC, across several engineering programs, including Biomedical Engineering, Aerospace Engineering, Telecommunications Engineering, and Telematics Engineering.
 
 This website provides information about my research, publications, teaching activities, and ongoing projects.
