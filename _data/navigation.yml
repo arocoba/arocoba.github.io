@@ -14,16 +14,13 @@ main:
   - title: "Talks"
     url: /talks/    
     
-  # - title: "CV"
-  #  url: /cv/
+  - title: "Projects"
+    url: /projects/
 
-  # - title: "Teaching"
-  #  url: /teaching/    
+  - title: "Lab"
+    url: /lab/    
     
   - title: "Code"
     url: /code/
       
-  # - title: "CV"
-  #   url: /cv-json/
-    
 
